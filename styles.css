@@ -1,0 +1,193 @@
+html {
+    font-size: 10px;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Outfit:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+body {
+    font-family: "Barlow Semi Condense", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+    max-width: 50rem;
+    /* padding: 7.1rem 2.4rem; */
+    /* flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+    background-color: #ECF2F8;
+}
+
+.child {
+    padding: 2.6rem 3.2rem;
+    /* width: 32.7rem; */
+    height: fit-content;
+    border-radius: 8px;
+    box-shadow: 40px 60px 50px -47px rgba(72, 85, 106, 0.25);
+}
+
+.child-Daniel {
+    background-color: #733FC8;
+}
+
+.child-Jonathan {
+    background-color: #48556A;
+}
+
+.child-janette {
+    background-color: #FFF;
+}
+
+.child-Patrick {
+    background-color: #19202D;
+}
+
+.child-kira {
+    background-color: #FFF;
+}
+
+img {
+    width: 2.8rem;
+    height: 2.8rem;
+    border-radius: 2.8rem;
+    border: 0.2rem solid #A775F1;
+}
+
+.titles {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 1.7rem;
+}
+
+.title-child {
+    display: flex;
+    flex-direction: column;
+    margin: 0 0 0 0;
+    padding: 0 0 0 0;
+    /* gap: 0.2rem; */
+    /* justify-content: center; */
+    /* text-align: center; */
+}
+
+h5 {
+    color: #FFF;
+    font-family: "Barlow Semi Condensed";
+    font-size: 1.3rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin: 0 0 0 0;
+}
+
+.h5-janette-kira {
+    color: #48556A;
+}
+
+span {
+    color: #FFF;
+
+    font-family: "Barlow Semi Condensed";
+    font-size: 1.1rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.1rem;
+    opacity: 0.5;
+}
+
+.span-janette-kira {
+    color: #48556A;
+    font-family: "Barlow Semi Condensed";
+    font-size: 1.1rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.1rem;
+    opacity: 0.5;
+}
+
+p {
+    color: #FFF;
+    font-family: "Barlow Semi Condensed";
+    font-size: 1.3rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.8rem;
+    opacity: 0.7;
+}
+
+.p-daniel {
+    color: #CFCFCF;
+}
+
+.p-jeanette-kira {
+    color: #48556A;
+}
+
+h1 {
+    color: #FFF;
+
+    font-family: "Barlow Semi Condensed";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.h1-janette-kira {
+    color: #48556A;
+}
+
+.h1-patrick {
+    color: #ECF2F8;
+}
+
+@media screen and (min-width: 76.8rem) {
+    main {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, auto);
+
+        max-width: 111rem;
+        width: 100%;
+        gap: 2.4rem;
+        width: 102.4rem;
+        padding: 16.5rem 16.4rem;
+    }
+
+    .child-Daniel {
+        /* Daniel */
+        grid-column: 1 / 3;
+        grid-row: 1 / 2;
+        height: auto;
+    }
+
+    .child-Jonathan {
+        grid-column: 3/4;
+        grid-row: 1 / 2;
+        height: auto;
+    }
+
+    .child-janette {
+        grid-column: 1/2;
+        grid-row: 2/3;
+        height: auto;
+    }
+
+    .child-Patrick {
+        grid-column: 2/4;
+        grid-row: 2/3;
+        height: auto;
+    }
+
+    .child-kira {
+        grid-column: 4/5;
+        grid-row: 1/3;
+        height: auto;
+    }
+}
